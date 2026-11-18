@@ -1,30 +1,10 @@
-# Gestor de gastos por consola (Java)
+# Proyectos Java para emprendedores
 
-Aplicación de consola para registrar y consultar gastos durante la ejecución. Proyecto formativo que practica modelado sencillo, validación de entradas y operaciones con importes.
+Ruta práctica de proyectos de consola, con dificultad gradual.
 
-## Funcionalidades
+## Proyectos
 
-- Añadir gastos con descripción, categoría e importe.
-- Mostrar gastos con su fecha.
-- Calcular el total.
-- Eliminar un gasto por posición.
-- Validar entradas y controlar importes no válidos.
+1. [Gestor de gastos](01-gestor-gastos/README.md) — registros, validación, `ArrayList`, fechas e importes con `BigDecimal`.
+2. [Agenda de contactos](02-agenda-contactos/README.md) — clases y objetos, `ArrayList`, búsqueda y eliminación.
 
-## Tecnologías y conceptos
-
-Java, `ArrayList`, clases y métodos, `BigDecimal` para importes monetarios y `LocalDate` para fechas. No requiere bibliotecas externas.
-
-## Requisitos y ejecución
-
-JDK 11 o posterior. Desde `01-gestor-gastos/`:
-
-```bash
-javac -d out src/Main.java
-java -cp out Main
-```
-
-## Limitación conocida
-
-Los datos se guardan en memoria mientras el programa está abierto; al salir se pierden. La persistencia en archivo queda como posible mejora.
-
-> Este repositorio se mantiene privado; su documentación no cambia la visibilidad ni comparte el código públicamente.
+Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. Este repositorio es privado.

@@ -9,5 +9,6 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 3. [Inventario de tienda](03-inventario-tienda/README.md) — objetos, actualización de stock, búsqueda y cálculo del valor total.
 4. [Gestor de tareas](04-gestor-tareas/README.md) — colecciones, estado de tareas y persistencia local en archivo de texto.
 5. [Analizador de ventas](05-analizador-ventas/README.md) — agrupación con `Map`, totales y facturación por producto.
+6. [Agenda de citas](06-agenda-citas/README.md) — fechas, ordenación cronológica y prevención de solapamientos de horarios.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. Este repositorio es privado.

@@ -11,5 +11,6 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 5. [Analizador de ventas](05-analizador-ventas/README.md) — agrupación con `Map`, totales y facturación por producto.
 6. [Agenda de citas](06-agenda-citas/README.md) — fechas, ordenación cronológica y prevención de solapamientos de horarios.
 7. [Gestor de pedidos](07-gestor-pedidos/README.md) — enumeraciones y reglas de transición de estados.
+8. [Cotizador de envíos](08-cotizador-envios/README.md) — interfaces, polimorfismo y estrategias de cálculo.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. Este repositorio es privado.

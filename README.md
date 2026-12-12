@@ -13,5 +13,6 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 7. [Gestor de pedidos](07-gestor-pedidos/README.md) — enumeraciones y reglas de transición de estados.
 8. [Cotizador de envíos](08-cotizador-envios/README.md) — interfaces, polimorfismo y estrategias de cálculo.
 9. [Control financiero por categorías](09-control-financiero/README.md) — `enum`, Streams, agregación por categoría y `BigDecimal`.
+10. [Calculadora de presupuestos](10-calculadora-presupuestos/README.md) — separación de lógica, `BigDecimal`, redondeo y pruebas automatizadas.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. Este repositorio es privado.

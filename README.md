@@ -16,5 +16,6 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 10. [Calculadora de presupuestos](10-calculadora-presupuestos/README.md) — separación de lógica, `BigDecimal`, redondeo y pruebas automatizadas.
 11. [Agenda de proveedores](11-agenda-proveedores/README.md) — modelado, validación, Streams y persistencia local con `Files`.
 12. [Importador de ventas desde CSV](12-importador-ventas-csv/README.md) — lectura de archivos, validación por fila y análisis agrupado.
+13. [Generador de catálogo HTML](13-generador-catalogo-html/README.md) — generación de HTML, escape de texto y escritura UTF-8.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. Este repositorio es privado.

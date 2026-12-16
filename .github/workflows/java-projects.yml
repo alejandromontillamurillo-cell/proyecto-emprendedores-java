@@ -1,0 +1,48 @@
+name: Proyectos Java
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  compile-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener código
+        uses: actions/checkout@v4
+
+      - name: Configurar JDK 11
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '11'
+
+      - name: Compilar proyectos y ejecutar pruebas disponibles
+        shell: bash
+        run: |
+          set -euo pipefail
+          found_project=false
+          for project in [0-9][0-9]-*; do
+            [[ -d "$project/src" ]] || continue
+            found_project=true
+            classes="$RUNNER_TEMP/java-projects/${project##*/}"
+            mkdir -p "$classes"
+            echo "Compilando $project"
+            javac --release 11 -d "$classes" "$project"/src/*.java
+
+            if [[ -d "$project/test" ]] && compgen -G "$project/test/*.java" > /dev/null; then
+              echo "Compilando pruebas de $project"
+              javac --release 11 -cp "$classes" -d "$classes" "$project"/test/*.java
+              for test_file in "$project"/test/*.java; do
+                test_class="$(basename "$test_file" .java)"
+                echo "Ejecutando $project/$test_class"
+                java -cp "$classes" "$test_class"
+              done
+            fi
+          done
+          if [[ "$found_project" != true ]]; then
+            echo "No se encontraron proyectos NN-*/src/*.java" >&2
+            exit 1
+          fi

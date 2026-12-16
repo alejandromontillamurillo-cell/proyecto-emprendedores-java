@@ -1,5 +1,6 @@
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+import java.time.format.ResolverStyle;
 
 /** Representa una cita reservada por un cliente. */
 public class Cita {
@@ -39,4 +40,3 @@ public class Cita {
         return "ID " + id + " | " + fechaHora.format(FORMATO) + " | " + cliente + " | " + motivo;
     }
 }
-import java.time.format.ResolverStyle;

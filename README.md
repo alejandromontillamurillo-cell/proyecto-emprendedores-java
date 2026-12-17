@@ -18,6 +18,7 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 12. [Importador de ventas desde CSV](12-importador-ventas-csv/README.md) — lectura de archivos, validación por fila y análisis agrupado.
 13. [Generador de catálogo HTML](13-generador-catalogo-html/README.md) — generación de HTML, escape de texto y escritura UTF-8.
 14. [Planificador de mantenimiento](14-planificador-mantenimiento/README.md) — fechas, estados calculados y ordenación de revisiones.
+15. [Gestor de incidencias](15-gestor-incidencias/README.md) — prioridades, validación, filtros y transiciones controladas de estado.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. El repositorio es público; el código no tiene todavía una licencia elegida.
 

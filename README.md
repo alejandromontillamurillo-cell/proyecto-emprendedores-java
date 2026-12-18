@@ -19,6 +19,7 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 13. [Generador de catálogo HTML](13-generador-catalogo-html/README.md) — generación de HTML, escape de texto y escritura UTF-8.
 14. [Planificador de mantenimiento](14-planificador-mantenimiento/README.md) — fechas, estados calculados y ordenación de revisiones.
 15. [Gestor de incidencias](15-gestor-incidencias/README.md) — prioridades, validación, filtros y transiciones controladas de estado.
+16. [Control de hábitos](16-control-habitos/README.md) — seguimiento semanal, fechas únicas y rachas consecutivas con `LocalDate`.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. El repositorio es público; el código no tiene todavía una licencia elegida.
 

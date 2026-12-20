@@ -21,6 +21,7 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 15. [Gestor de incidencias](15-gestor-incidencias/README.md) — prioridades, validación, filtros y transiciones controladas de estado.
 16. [Control de hábitos](16-control-habitos/README.md) — seguimiento semanal, fechas únicas y rachas consecutivas con `LocalDate`.
 17. [Control de jornada](17-control-jornada/README.md) — registro persistente de entradas y salidas, duración con `Duration` y resumen semanal.
+18. [Gestor de recetas](18-gestor-recetas/README.md) — composición de clases, búsqueda por ingrediente y escalado decimal de raciones.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. El repositorio es público; el código no tiene todavía una licencia elegida.
 

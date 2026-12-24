@@ -25,6 +25,7 @@ Ruta práctica de proyectos de consola, con dificultad gradual.
 19. [Encuestas de satisfacción](19-encuestas-satisfaccion/README.md) — valoración, distribución, promedio y seguimiento de opiniones bajas.
 20. [Control de consumo eléctrico](20-control-consumo-electrico/README.md) — lecturas acumuladas con `BigDecimal`, consistencia cronológica y cálculo de consumo entre fechas.
 21. [Cola de atención a clientes](21-cola-atencion-clientes/README.md) — turnos FIFO con `Queue`, numeración automática y validación de datos.
+22. [Control de garantías de productos](22-control-garantias-productos/README.md) — búsqueda por `HashMap`, fechas de vencimiento, filtros y validación de números de serie.
 
 Los proyectos están pensados para ejecutarse localmente con JDK 11 o posterior. Cada carpeta contiene su propio README con instrucciones y retos. El repositorio es público; el código no tiene todavía una licencia elegida.
 
